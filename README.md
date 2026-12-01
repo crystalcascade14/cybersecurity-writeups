@@ -6,6 +6,14 @@ My primary interests include penetration testing, digital forensics, Linux, netw
 
 ---
 
+## 🎄 Advent of Cyber 2026
+
+My walkthrough series for TryHackMe’s Advent of Cyber 2026.
+
+| Day | Challenge |
+| --- | --- |
+| 01 | [Who’s Home?](writeups/Advent-of-Cyber-2026/day-01-whos-home.md) |
+
 ## 🏝️ Hacker Holidays 2026
 
 My walkthrough series for TryHackMe's **Hacker Holidays 2026** challenges.
