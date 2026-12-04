@@ -1,4 +1,4 @@
-# Cybersecurity Write-ups & Research
+﻿# Cybersecurity Write-ups & Research
 
 A collection of my hands-on cybersecurity write-ups, TryHackMe walkthroughs, technical experiments, and articles documenting my journey into cybersecurity.
 
@@ -13,6 +13,15 @@ My walkthrough series for TryHackMe’s Advent of Cyber 2026.
 | Day | Challenge |
 | --- | --- |
 | 01 | [Who’s Home?](writeups/Advent-of-Cyber-2026/day-01-whos-home.md) |
+
+
+## Side Quests
+
+Bonus side challenges released alongside the main Advent of Cyber 2026 series.
+
+| Side Quest | Challenge |
+| --- | --- |
+| 1 | [Climbing Harness](writeups/Advent-of-Cyber-2026/Side%20Challenges/climbing-harness.md) |
 
 ## 🏝️ Hacker Holidays 2026
 
