@@ -3,7 +3,7 @@
 ## Part I
 
 ```text
-Nmap -sC -sV 10.64.142.66
+nmap -sC -sV 10.64.142.66
 ```
 
 to scan for open ports and services
@@ -40,7 +40,7 @@ As I tested, this token `34bc76c9e05ab8affc7733610b780eb16cd46cce8c31bd9ea367f77
 
 ![7.png](images/7.png)
 
-Now let’s go to burp and modify the intercepted request with our “100” token and change the score to 100 as well `ec8425c96f613570d7bdc5c513c6e579ee707a187adaf7826c33f237dbebccc9`:
+Now let’s go to Burp and modify the intercepted request with our “100” token and change the score to 100 as well `ec8425c96f613570d7bdc5c513c6e579ee707a187adaf7826c33f237dbebccc9`:
 
 ![8.png](images/8.png)
 
@@ -48,7 +48,7 @@ Forward. Go back on the web and see:
 
 ![9.png](images/9.png)
 
-Now go back to burp. Turn the Intercept off and go back to the browser. Enjoy your first flag:
+Now go back to Burp. Turn the Intercept off and go back to the browser. Enjoy your first flag:
 
 ![10.jpeg](images/10.jpeg)
 
