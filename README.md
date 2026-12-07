@@ -22,6 +22,7 @@ Bonus side challenges released alongside the main Advent of Cyber 2026 series.
 | Side Quest | Challenge |
 | --- | --- |
 | 1 | [Climbing Harness](writeups/Advent-of-Cyber-2026/Side%20Challenges/climbing-harness.md) |
+| 2 | [Word Travels Fast](writeups/Advent-of-Cyber-2026/Side%20Challenges/word-travels-fast.md) |
 
 ## 🏝️ Hacker Holidays 2026
 
