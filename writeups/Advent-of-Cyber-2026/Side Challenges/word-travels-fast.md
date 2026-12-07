@@ -122,14 +122,3 @@ dwdddwwaaaaaswwaassdsdddwsaawwddwdddsssaaawwaassdsdwwwddaassdddww
 
 When it finishes, read the top tile row — that's the code to submit.
 
-## Why not a stego tool?
-
-This is file-format forensics, not classic steganography, so a tool like OpenStego wouldn't find it: OpenStego only extracts LSB data it embedded in image cover files, whereas here the data is appended in an ignored MP4 atom. The tools that surface it are file-carving ones — `strings`, `binwalk`, `xxd`/`hexdump`, and `foremost`/`scalpel`.
-
-## Lessons learned
-
-- **Clean metadata does not mean a clean file.** `exiftool` showed nothing, but data had been appended after the video stream.
-- **Filter `strings` output.** When `tail` shows only junk, use `-n 20` or `grep` for expected words instead of assuming the secret is at the very end.
-- **Read the flavour text closely.** The poem described the exact technique: overwrite 64 bytes to wake the "elf" (ELF).
-- **Know your magic bytes.** `7f 45 4c 46` = ELF; recognising file signatures turns hex dumps into clues.
-- **Run unknown binaries in a VM.** The program came from an untrusted file, so run it inside a disposable Kali virtual machine.
